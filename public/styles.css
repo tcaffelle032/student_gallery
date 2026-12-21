@@ -2,12 +2,12 @@
   --bg: #f8fafc;
   --surface: #ffffff;
   --text: #0f172a;
-  --muted: #475569;
+  --muted: #7f0507;
   --border: #e2e8f0;
-  --accent: #0094ca; /* Code.org teal */
-  --accent-dark: #0074a0;
-  --badge-bg: #e0f2fe;
-  --badge-text: #0369a1;
+  --accent: #690506; /* Code.org teal */
+  --accent-dark: #520406;
+  --badge-bg: #7f0507;
+  --badge-text: #fff;
   --radius: 12px;
 }
 
@@ -40,13 +40,27 @@ body {
 }
 
 .site-header {
-  background: linear-gradient(135deg, #0094ca, #7665a0);
+  background: #690506;
   color: #fff;
   padding: 2rem 0;
   margin-bottom: 1.5rem;
 }
 
-.site-header h1 { margin: 0 0 0.35rem; font-size: clamp(1.5rem, 3vw, 2.25rem); }
+#site-title {
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+  margin: 0 0 0.35rem;
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+#site-title::before {
+  content: "";
+  flex: 0 0 1lh;
+  height: 1lh;
+  background: url("images/logo.png") center / contain no-repeat;
+}
+
 .subtitle { margin: 0; opacity: 0.92; }
 
 .controls {
@@ -96,7 +110,7 @@ body {
 
 .card-thumb {
   height: 145px;
-  background: linear-gradient(135deg, #0ea5e9, #6366f1);
+  background: linear-gradient(180deg, #690506 , #fff);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -150,7 +164,7 @@ body {
 
 .card h3 { margin: 0 0 0.25rem; font-size: 1.1rem; }
 .card-author { margin: 0 0 0.6rem; font-size: 0.875rem; color: var(--muted); }
-.card-desc { margin: 0 0 1rem; font-size: 0.9rem; color: var(--muted); flex: 1; }
+.card-desc { margin: 0 0 1rem; font-size: 0.9rem; color: var(--text); flex: 1; }
 
 .btn {
   display: inline-flex;
