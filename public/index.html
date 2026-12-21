@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Code.org Gallery</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 id="site-title">Student Code.org Gallery</h1>
+      <p id="site-subtitle" class="subtitle">Loading projects...</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls" aria-label="Filter projects">
+      <input
+        id="search-input"
+        type="search"
+        placeholder="Search by title, student, or description..."
+        autocomplete="off"
+      />
+      <select id="class-filter" aria-label="Filter by class">
+        <option value="all">All Classes</option>
+      </select>
+      <select id="lab-filter" aria-label="Filter by Code.org lab">
+        <option value="all">All Labs</option>
+      </select>
+    </section>
+
+    <p id="status-bar" class="status-bar" aria-live="polite"></p>
+    <section id="gallery-grid" class="gallery-grid" aria-label="Student projects"></section>
+  </main>
+
+  <dialog id="player-modal" class="player-modal">
+    <div class="modal-header">
+      <div>
+        <h2 id="modal-title"></h2>
+        <p id="modal-meta" class="modal-meta"></p>
+      </div>
+      <div class="modal-actions">
+        <a id="modal-external" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+          Open on Code.org
+        </a>
+        <button id="modal-close" class="btn btn-close" aria-label="Close project">&times;</button>
+      </div>
+    </div>
+    <p id="modal-description" class="modal-description"></p>
+    <div id="iframe-stage" class="iframe-stage">
+      <iframe
+        id="project-iframe"
+        title="Code.org Student Project"
+        allow="autoplay; fullscreen"
+        loading="lazy"
+      ></iframe>
+    </div>
+  </dialog>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

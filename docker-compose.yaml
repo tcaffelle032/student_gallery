@@ -1,0 +1,13 @@
+services:
+  gallery:
+    build: .
+    ports:
+      - "${PORT:-3000}:3000"
+    environment:
+      PORT: 3000
+      SITE_TITLE: "${SITE_TITLE:-Student Code.org Gallery}"
+      SITE_SUBTITLE: "${SITE_SUBTITLE:-Interactive apps, games, and websites built by students}"
+      SHEET_CSV_URL: "${SHEET_CSV_URL:-}"
+      CACHE_TTL_SECONDS: "${CACHE_TTL_SECONDS:-60}"
+      ADMIN_TOKEN: "${ADMIN_TOKEN:-}"
+    restart: unless-stopped
