@@ -1,0 +1,35 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Gallery: Start server + Chrome DevTools",
+            "type": "node",
+            "request": "launch",
+            "program": "${workspaceFolder}/server.js",
+            "envFile": "${workspaceFolder}/.env",
+            "serverReadyAction": {
+                "pattern": "Running on http://localhost:3000",
+                "action": "startDebugging",
+                "name": "Gallery: Open Chrome DevTools (server running)",
+                "killOnServerStop": true
+            }
+        },
+        {
+            "name": "Gallery: Open Chrome DevTools (server running)",
+            "type": "chrome",
+            "request": "launch",
+            "url": "http://localhost:3000/",
+            "webRoot": "${workspaceFolder}/public",
+            "runtimeArgs": ["--auto-open-devtools-for-tabs"]
+        },
+        {
+            "name": "Gallery: Attach to Chrome (9222)",
+            "type": "chrome",
+            "request": "attach",
+            "address": "127.0.0.1",
+            "port": 9222,
+            "urlFilter": "http://localhost:3000/*",
+            "webRoot": "${workspaceFolder}/public"
+        }
+    ]
+}

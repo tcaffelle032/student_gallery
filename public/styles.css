@@ -3,7 +3,7 @@
   --surface: #ffffff;
   --text: #0f172a;
   --muted: #7f0507;
-  --border: #e2e8f0;
+  --border: #7f0507;
   --accent: #690506; /* Code.org teal */
   --accent-dark: #520406;
   --badge-bg: #7f0507;
@@ -11,7 +11,7 @@
   --radius: 12px;
 }
 
-@media (prefers-color-scheme: dark) {
+/* @media (prefers-color-scheme: dark) {
   :root {
     --bg: #0f172a;
     --surface: #1e293b;
@@ -21,7 +21,7 @@
     --badge-bg: #0c4a6e;
     --badge-text: #bae6fd;
   }
-}
+} */
 
 * { box-sizing: border-box; }
 
